@@ -1,0 +1,57 @@
+Below is the same idea rewritten as a professional Product Requirements Document (PRD), using clear, formal language and standard sections.
+
+
+---
+
+Product Requirements Document (PRD)
+
+Product Name: Multilingual Advice Web App
+
+
+---
+
+1. Overview
+
+The Advice Web App is a single-page web application designed to provide users with helpful advice tailored to their preferences. The application allows users to choose the type of advice they want, select their preferred language, and give feedback on the advice they receive. The goal of the product is to deliver quick, accessible, and personalized advice in a simple and user-friendly interface.
+
+
+---
+
+2. Features
+
+The application allows users to select whether they want advice intended for a girl or for a man. It provides a collection of multiple advice messages that are displayed one at a time, with the ability to generate new advice on demand. The app includes a language selection feature that supports English, French, and Spanish, enabling all text content to update based on the selected language. A feedback system is included so users can indicate whether the advice was helpful or not. Interactive buttons are provided for generating advice, switching languages, and submitting feedback.
+
+
+---
+
+3. Technical Requirements
+
+The application must be built as a one-page web app using HTML to structure the content, CSS to handle layout, colors, and visual styling, and JavaScript to manage logic and interactivity. JavaScript will handle advice selection, language switching, user input handling, and feedback responses. The app should run entirely in the browser without requiring a backend server. The codebase should be organized, readable, and easy to maintain.
+
+
+---
+
+4. User Stories
+
+As a user, I want to choose my preferred language so that I can read advice in a language I understand.
+
+As a user, I want to select whether I want advice for a girl or a man so that the advice feels relevant to me.
+
+As a user, I want to receive advice instantly after clicking a button so that I do not have to wait.
+
+As a user, I want to get new advice whenever I want so that I can explore multiple suggestions.
+
+As a user, I want to give feedback on the advice so that my opinion is acknowledged by the app.
+
+
+
+---
+
+5. Design Specifications
+
+The webpage should have a clean, modern, and user-friendly design. The layout must be divided into clear sections for language selection, advice type selection, advice display, and feedback. The background should use calm, soft colors to create a welcoming experience, while buttons should use brighter colors to clearly indicate interactivity. All content should be centered and evenly spaced, with readable typography and smooth visual transitions when advice or language content changes.
+
+
+---
+
+If you want, I can also shorten this for school submission, turn it into a rubric-ready PRD, or convert it directly into HTML/CSS/JS code.
