@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Multilingual Advice</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-label="Multilingual Advice App">
+      <header class="header">
+        <h1 id="appTitle" class="title">Multilingual Advice</h1>
+        <p id="appSubtitle" class="subtitle">
+          Quick, personalized advice in your language.
+        </p>
+      </header>
+
+      <section class="card" aria-label="Controls">
+        <div class="row">
+          <div class="field">
+            <label id="languageLabel" class="label" for="languageSelect"
+              >Language</label
+            >
+            <select id="languageSelect" class="select" aria-label="Language">
+              <option value="en">English</option>
+              <option value="fr">Français</option>
+              <option value="es">Español</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <span id="typeLabel" class="label">Advice for</span>
+            <div class="segmented" role="radiogroup" aria-label="Advice type">
+              <label class="segmented-option">
+                <input
+                  type="radio"
+                  name="adviceType"
+                  value="girl"
+                  checked
+                />
+                <span id="typeGirl">A girl</span>
+              </label>
+              <label class="segmented-option">
+                <input type="radio" name="adviceType" value="man" />
+                <span id="typeMan">A man</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="row actions">
+          <button id="newAdviceBtn" class="btn primary" type="button">
+            New advice
+          </button>
+          <button id="copyBtn" class="btn" type="button">Copy</button>
+        </div>
+      </section>
+
+      <section class="card" aria-label="Advice">
+        <div class="adviceHeader">
+          <h2 id="adviceTitle" class="cardTitle">Advice</h2>
+          <span id="adviceMeta" class="meta" aria-live="polite"></span>
+        </div>
+        <p id="adviceText" class="adviceText" aria-live="polite"></p>
+      </section>
+
+      <section class="card" aria-label="Feedback">
+        <h2 id="feedbackTitle" class="cardTitle">Was this helpful?</h2>
+        <div class="row actions">
+          <button id="helpfulBtn" class="btn success" type="button">
+            Helpful
+          </button>
+          <button id="notHelpfulBtn" class="btn danger" type="button">
+            Not helpful
+          </button>
+        </div>
+        <p id="feedbackNote" class="note" aria-live="polite"></p>
+        <div class="stats" aria-label="Feedback stats">
+          <div class="stat">
+            <span id="helpfulCountLabel" class="statLabel">Helpful</span>
+            <span id="helpfulCount" class="statValue">0</span>
+          </div>
+          <div class="stat">
+            <span id="notHelpfulCountLabel" class="statLabel">Not helpful</span>
+            <span id="notHelpfulCount" class="statValue">0</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <small id="footerText" class="footerText"
+          >Runs entirely in your browser. No data is sent to a server.</small
+        >
+      </footer>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
